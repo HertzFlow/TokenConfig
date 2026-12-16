@@ -1,6 +1,22 @@
 {
     "symbols": [
         {
+            "symbol": "WETH/USD",
+            "binance": {
+                "symbol": "WETHUSDT",
+                "enabled": true
+            },
+            "kp": 0
+        },
+        {
+            "symbol": "CRV/USD",
+            "binance": {
+                "symbol": "CRVUSDT",
+                "enabled": true
+            },
+            "kp": 0
+        },
+        {
             "symbol": "ETH/USD",
             "binance": {
                 "symbol": "ETHUSDT",
@@ -41,6 +57,110 @@
             "kp": 5
         },
         {
+            "symbol": "USDT/USD",
+            "binance": {
+                "symbol": "USDTUSD",
+                "enabled": true
+            },
+            "kp": 6
+        },
+        {
+            "symbol": "USD/JPY",
+            "binance": {
+                "symbol": "USDJPYUSDT",
+                "enabled": true
+            },
+            "kp": 1
+        },
+        {
+            "symbol": "EUR/USD",
+            "binance": {
+                "symbol": "EURUSDT",
+                "enabled": true
+            },
+            "kp": 2
+        },
+        {
+            "symbol": "GBP/USD",
+            "binance": {
+                "symbol": "GBPUSDT",
+                "enabled": true
+            },
+            "kp": 3
+        },
+        {
+            "symbol": "USD/CAD",
+            "binance": {
+                "symbol": "USDCADUSDT",
+                "enabled": true
+            },
+            "kp": 4
+        },
+        {
+            "symbol": "USD/CHF",
+            "binance": {
+                "symbol": "USDCHFUSDT",
+                "enabled": true
+            },
+            "kp": 1
+        },
+        {
+            "symbol": "AUD/USD",
+            "binance": {
+                "symbol": "AUDUSDT",
+                "enabled": true
+            },
+            "kp": 2
+        },
+        {
+            "symbol": "TSLA/USD",
+            "binance": {
+                "symbol": "TSLAUSDT",
+                "enabled": true
+            },
+            "kp": 5
+        },
+        {
+            "symbol": "NVDA/USD",
+            "binance": {
+                "symbol": "NVDAUSDT",
+                "enabled": true
+            },
+            "kp": 6
+        },
+        {
+            "symbol": "AAPL/USD",
+            "binance": {
+                "symbol": "AAPLUSDT",
+                "enabled": true
+            },
+            "kp": 1
+        },
+        {
+            "symbol": "GOOG/USD",
+            "binance": {
+                "symbol": "GOOGUSDT",
+                "enabled": true
+            },
+            "kp": 2
+        },
+        {
+            "symbol": "QQQ/USD",
+            "binance": {
+                "symbol": "QQQUSDT",
+                "enabled": true
+            },
+            "kp": 3
+        },
+        {
+            "symbol": "SPY/USD",
+            "binance": {
+                "symbol": "SPYUSDT",
+                "enabled": true
+            },
+            "kp": 4
+        },
+        {
             "symbol": "SOL/USD",
             "binance": {
                 "symbol": "SOLUSDT",
@@ -54,7 +174,79 @@
                 "symbol": "XRPUSDT",
                 "enabled": true
             },
+            "kp": 6
+        },
+        {
+            "symbol": "HYPE/USD",
+            "binance": {
+                "symbol": "HYPEUSDT",
+                "enabled": true
+            },
+            "kp": 1
+        },
+        {
+            "symbol": "XAU/USD",
+            "binance": {
+                "symbol": "XAUUSDT",
+                "enabled": true
+            },
             "kp": 2
+        },
+        {
+            "symbol": "XAG/USD",
+            "binance": {
+                "symbol": "XAGUSDT",
+                "enabled": true
+            },
+            "kp": 3
+        },
+        {
+            "symbol": "FARTCOIN/USD",
+            "binance": {
+                "symbol": "FARTCOINUSDT",
+                "enabled": true
+            },
+            "kp": 4
+        },
+        {
+            "symbol": "BONK/USD",
+            "binance": {
+                "symbol": "BONKUSDT",
+                "enabled": true
+            },
+            "kp": 5
+        },
+        {
+            "symbol": "PEPE/USD",
+            "binance": {
+                "symbol": "PEPEUSDT",
+                "enabled": true
+            },
+            "kp": 6
+        },
+        {
+            "symbol": "SHIB/USD",
+            "binance": {
+                "symbol": "SHIBUSDT",
+                "enabled": true
+            },
+            "kp": 1
+        },
+        {
+            "symbol": "WIF/USD",
+            "binance": {
+                "symbol": "WIFUSDT",
+                "enabled": true
+            },
+            "kp": 2
+        },
+        {
+            "symbol": "UKOILSPOT/USD",
+            "binance": {
+                "symbol": "BZUSDT",
+                "enabled": true
+            },
+            "kp": 3
         },
         {
             "symbol": "USOILSPOT/USD",
@@ -62,12 +254,204 @@
                 "symbol": "CLUSDT",
                 "enabled": true
             },
+            "kp": 4
+        },
+        {
+            "symbol": "MU/USD",
+            "binance": {
+                "symbol": "MUUSDT",
+                "enabled": true
+            },
+            "kp": 4
+        },
+        {
+            "symbol": "AMD/USD",
+            "binance": {
+                "symbol": "AMDUSDT",
+                "enabled": true
+            },
+            "kp": 5
+        },
+        {
+            "symbol": "MSFT/USD",
+            "binance": {
+                "symbol": "MSFTUSDT",
+                "enabled": true
+            },
+            "kp": 6
+        },
+        {
+            "symbol": "META/USD",
+            "binance": {
+                "symbol": "METAUSDT",
+                "enabled": true
+            },
+            "kp": 2
+        },
+        {
+            "symbol": "AMZN/USD",
+            "binance": {
+                "symbol": "AMZNUSDT",
+                "enabled": true
+            },
             "kp": 3
         },
         {
-            "symbol": "UKOILSPOT/USD",
+            "symbol": "PLTR/USD",
             "binance": {
-                "symbol": "BZUSDT",
+                "symbol": "PLTRUSDT",
+                "enabled": true
+            },
+            "kp": 5
+        },
+        {
+            "symbol": "COIN/USD",
+            "binance": {
+                "symbol": "COINUSDT",
+                "enabled": true
+            },
+            "kp": 6
+        },
+        {
+            "symbol": "HOOD/USD",
+            "binance": {
+                "symbol": "HOODUSDT",
+                "enabled": true
+            },
+            "kp": 1
+        },
+        {
+            "symbol": "CRCL/USD",
+            "binance": {
+                "symbol": "CRCLUSDT",
+                "enabled": true
+            },
+            "kp": 2
+        },
+        {
+            "symbol": "MSTR/USD",
+            "binance": {
+                "symbol": "MSTRUSDT",
+                "enabled": true
+            },
+            "kp": 3
+        },
+        {
+            "symbol": "RIVN/USD",
+            "binance": {
+                "symbol": "RIVNUSDT",
+                "enabled": true
+            },
+            "kp": 5
+        },
+        {
+            "symbol": "TSM/USD",
+            "binance": {
+                "symbol": "TSMUSDT",
+                "enabled": true
+            },
+            "kp": 6
+        },
+        {
+            "symbol": "CRWV/USD",
+            "binance": {
+                "symbol": "CRWVUSDT",
+                "enabled": true
+            },
+            "kp": 2
+        },
+        {
+            "symbol": "HIMS/USD",
+            "binance": {
+                "symbol": "HIMSUSDT",
+                "enabled": true
+            },
+            "kp": 3
+        },
+        {
+            "symbol": "USDXY/USD",
+            "binance": {
+                "symbol": "USDXYUSDT",
+                "enabled": true
+            },
+            "kp": 5
+        },
+        {
+            "symbol": "0G/USD",
+            "binance": {
+                "symbol": "0GUSDT",
+                "enabled": true
+            },
+            "kp": 1
+        },
+        {
+            "symbol": "MOODENG/USD",
+            "binance": {
+                "symbol": "MOODENGUSDT",
+                "enabled": true
+            },
+            "kp": 3
+        },
+        {
+            "symbol": "ARM/USD",
+            "binance": {
+                "symbol": "ARMUSDT",
+                "enabled": true
+            },
+            "kp": 1
+        },
+        {
+            "symbol": "AVGO/USD",
+            "binance": {
+                "symbol": "AVGOUSDT",
+                "enabled": true
+            },
+            "kp": 2
+        },
+        {
+            "symbol": "MRVL/USD",
+            "binance": {
+                "symbol": "MRVLUSDT",
+                "enabled": true
+            },
+            "kp": 6
+        },
+        {
+            "symbol": "IREN/USD",
+            "binance": {
+                "symbol": "IRENUSDT",
+                "enabled": true
+            },
+            "kp": 2
+        },
+        {
+            "symbol": "NBIS/USD",
+            "binance": {
+                "symbol": "NBISUSDT",
+                "enabled": true
+            },
+            "kp": 3
+        },
+        {
+            "symbol": "OKLO/USD",
+            "binance": {
+                "symbol": "OKLOUSDT",
+                "enabled": true
+            },
+            "kp": 1
+        },
+        {
+            "symbol": "RKLB/USD",
+            "binance": {
+                "symbol": "RKLBUSDT",
+                "enabled": true
+            },
+            "kp": 5
+        },
+        {
+            "symbol": "ASTS/USD",
+            "binance": {
+                "symbol": "ASTSUSDT",
                 "enabled": true
             },
             "kp": 3
@@ -137,25 +521,9 @@
             "kp": 5
         },
         {
-            "symbol": "XAU/USD",
+            "symbol": "WLFI/USD",
             "binance": {
-                "symbol": "XAUUSDT",
-                "enabled": true
-            },
-            "kp": 2
-        },
-        {
-            "symbol": "XAG/USD",
-            "binance": {
-                "symbol": "XAGUSDT",
-                "enabled": true
-            },
-            "kp": 3
-        },
-        {
-            "symbol": "NVDA/USD",
-            "binance": {
-                "symbol": "NVDAUSDT",
+                "symbol": "WLFIUSDT",
                 "enabled": true
             },
             "kp": 6
