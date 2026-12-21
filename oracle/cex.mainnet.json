@@ -1,6 +1,22 @@
 {
     "symbols": [
         {
+            "symbol": "USD1/USD",
+            "binance": {
+                "symbol": "USD1USDT",
+                "enabled": true
+            },
+            "kp": 1
+        },
+        {
+            "symbol": "USDT/USD",
+            "binance": {
+                "symbol": "USDTUSD",
+                "enabled": true
+            },
+            "kp": 2
+        },
+        {
             "symbol": "BTC/USD",
             "binance": {
                 "symbol": "BTCUSDT",
@@ -31,6 +47,14 @@
                 "enabled": true
             },
             "kp": 6
+        },
+        {
+            "symbol": "U/USD",
+            "binance": {
+                "symbol": "UUSDT",
+                "enabled": true
+            },
+            "kp": 1
         },
         {
             "symbol": "SOL/USD",
